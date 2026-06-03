@@ -1,31 +1,196 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>My Butterscotch ❤️</title>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Butterscotch ❤️</title>
+
 <style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
 body{
-font-family:Arial,sans-serif;
-background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+background:#fff0f5;
+color:#333;
+overflow-x:hidden;
+}
+
+.hero{
 height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('1780511574702.jpg');
+background-size:cover;
+background-position:center;
 display:flex;
 justify-content:center;
 align-items:center;
 text-align:center;
-margin:0;
+padding:20px;
 color:white;
 }
-h1{
+
+.hero-content h1{
 font-size:3rem;
+margin-bottom:15px;
+}
+
+.hero-content p{
+font-size:1.2rem;
+margin:8px 0;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 24px;
+border-radius:30px;
+background:#ff4f81;
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.section h2{
+font-size:2rem;
+margin-bottom:20px;
+color:#ff4f81;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+padding:10px;
+}
+
+.gallery img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 4px 15px rgba(0,0,0,.15);
+}
+
+.letter{
+max-width:800px;
+margin:auto;
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 4px 15px rgba(0,0,0,.1);
+line-height:1.8;
+}.heart{
+position:fixed;
+top:-20px;
+font-size:20px;
+animation:fall linear forwards;
+pointer-events:none;
+z-index:999;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+
+footer{
+background:#ff4f81;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
 }
 </style>
 </head>
+
 <body>
-<div>
-<h1>🎀 My Butterscotch ❤️</h1>
+
+<section class="hero">
+<div class="hero-content">
+<h1>🎀 For My Butterscotch ❤️</h1>
 <p>My Pyara Baccha 🌷💗</p>
-<p>Bestest Friends Since 2024 🤍</p>
 <p>Proposal Day: 26 November 2026 ❤️</p>
+<a href="#letter" class="btn">Open My Heart 💌</a>
 </div>
+</section>
+
+<section class="section">
+<h2>🌷 My Beautiful Butterscotch</h2>
+
+<div class="gallery">
+<img src="1780511574702.jpg">
+<img src="Snapchat-1042650779.jpg">
+<img src="Snapchat-1609666435.jpg">
+<img src="Snapchat-60509451.jpg">
+<img src="Snapchat-965707651.jpg">
+</div>
+</section>
+
+<section class="section" id="letter">
+<h2>💌 A Letter For You</h2>
+
+<div class="letter">
+Dear Butterscotch,<br><br>
+
+Thank you for every smile,
+every memory,
+and every beautiful moment.<br><br>
+
+You are my favorite notification,
+my comfort place,
+and my pyara baccha. 🎀💗🌷<br><br>
+
+Every photo, every conversation,
+and every moment with you
+becomes a memory I never want to lose.<br><br>
+
+Love,<br>
+❤️ Sohan
+</div>
+</section><footer>
+Forever & Always ♾️ ❤️<br>
+For My Butterscotch 🍯🎀
+</footer>
+
+<script>
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="💖";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*4+4)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+}
+
+setInterval(createHeart,350);
+
+document.querySelector(".btn").addEventListener("click",function(){
+setTimeout(()=>{
+alert("I Love You More Than Yesterday ❤️🌷");
+},300);
+});
+
+</script>
+
 </body>
 </html>
